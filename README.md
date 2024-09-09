@@ -1,46 +1,48 @@
+[日本語の Readme はこちら](https://github.com/baba-s/ugui-toorbar/blob/master/README_JP.md)  
+
 # uGUIToolbar
 
-「uGUIToolbar」は uGUI のオブジェクトを作成できるツールバーです  
+A toolbar that can create uGUI objects.  
 
-# 開発環境
+# Version
 
 - Unity 2017.3.0f3
 
-# 導入方法
+# Install
 
-1. 下記のページにアクセスして「uGUIToolbar.unitypackage」をダウンロードします  
+1. Go to the following page and download "uGUIToolbar.unitypackage".  
 https://github.com/baba-s/ugui-toorbar/blob/master/uGUIToolbar.unitypackage?raw=true
-2. ダウンロードした「uGUIToolbar.unitypackage」を Unity プロジェクトにインポートします  
+2. Import the downloaded "uGUIToolbar.unitypackage" into the Unity project.  
 
-# 使い方
+# Usage
 
 ![](https://raw.githubusercontent.com/baba-s/ugui-toorbar/master/Screenshots/001.png)
 
-Unity メニューの「Window>uGUI Toolbar」を選択すると  
+When you select "Window > uGUI Toolbar" in the Unity menu,  
 
 ![](https://raw.githubusercontent.com/baba-s/ugui-toorbar/master/Screenshots/002.png)
 
-uGUI のオブジェクトを作成できるツールバーが表示されます  
-そして、各ボタンを押すことで、それに紐付いたオブジェクトを作成できます  
+A tool bar that allows you to create uGUI objects is displayed.  
+By pressing each button, you can create an object attached to it.  
 
 ![](https://raw.githubusercontent.com/baba-s/ugui-toorbar/master/Screenshots/003.png)
 
-Unity エディタのどこかにドッキングしておくと、  
-いつでも簡単に uGUI のオブジェクトを作成できるようになります  
+Docking somewhere in the Unity editor,  
+You can easily create uGUI objects at any time.  
 
 ![](https://raw.githubusercontent.com/baba-s/ugui-toorbar/master/Screenshots/004.png)
 
-また、ウィンドウのタブを右クリックして「Vertical」をチェックすると  
+Also, right click on the tab of the window and check "Vertical",  
 
 ![](https://raw.githubusercontent.com/baba-s/ugui-toorbar/master/Screenshots/005.png)
 
-ツールバーを縦向きに表示できます  
+You can display the toolbar in portrait orientation.  
 
-# ボタン
+# Button
 
-|ボタン|作成できるオブジェクト|備考|
+|Button|Target|Remarks|
 |:--|:--|:--|
-|<img src="https://raw.githubusercontent.com/baba-s/ugui-toorbar/master/Screenshots/Create Empty Child.png" width=32 height=32>|空のゲームオブジェクト||
+|<img src="https://raw.githubusercontent.com/baba-s/ugui-toorbar/master/Screenshots/Create Empty Child.png" width=32 height=32>|Empty Child||
 |<img src="https://raw.githubusercontent.com/baba-s/ugui-toorbar/master/Screenshots/Text.png" width=32 height=32>|Text||
 |<img src="https://raw.githubusercontent.com/baba-s/ugui-toorbar/master/Screenshots/Image.png" width=32 height=32>|Image||
 |<img src="https://raw.githubusercontent.com/baba-s/ugui-toorbar/master/Screenshots/Raw Image.png" width=32 height=32>|Raw Image||
