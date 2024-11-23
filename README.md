@@ -1,4 +1,4 @@
-# voicevox
+# Multipurpose
 
 uGUI のオブジェクトを作成できるツールバーのエディタ拡張
 
