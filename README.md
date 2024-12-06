@@ -1,4 +1,4 @@
-# Multipurpose
+# hatemove
 
 uGUI のオブジェクトを作成できるツールバーのエディタ拡張
 
