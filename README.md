@@ -1,4 +1,4 @@
-# hatemove
+# didactice
 
 uGUI のオブジェクトを作成できるツールバーのエディタ拡張
 
